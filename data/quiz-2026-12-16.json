@@ -1,0 +1,628 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T01:12:54.548109+05:30",
+  "generator": "fallback-bank",
+  "categories": [
+    "Polity",
+    "History",
+    "Geography",
+    "Economy",
+    "Science & Tech",
+    "Environment",
+    "Current Affairs",
+    "International Relations",
+    "Art & Culture",
+    "Govt Schemes"
+  ],
+  "category_counts": {
+    "Polity": 3,
+    "History": 3,
+    "Geography": 3,
+    "Economy": 3,
+    "Science & Tech": 3,
+    "Environment": 3,
+    "Current Affairs": 3,
+    "International Relations": 3,
+    "Art & Culture": 3,
+    "Govt Schemes": 3
+  },
+  "count": 30,
+  "news": [
+    {
+      "title": "Pesticide residue found in cumin seeds of Karnataka-based company; FSSAI sanctions prosecution",
+      "source": "The Hindu - National",
+      "link": "https://www.thehindu.com/news/national/karnataka/pesticide-residue-found-in-cumin-seeds-of-karnataka-based-company-fssai-sanctions-prosecution/article71819199.ece",
+      "published": "2026-12-16T01:06:01+05:30"
+    },
+    {
+      "title": "Bengal mine explosion LIVE: Army joins rescue operations at Asansol coal mine accident site; death toll rises to five",
+      "source": "The Hindu - National",
+      "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
+      "published": "2026-12-16T00:56:29+05:30"
+    },
+    {
+      "title": "Irrigation Minister wants Devadula works to be speeded up",
+      "source": "The Hindu - National",
+      "link": "https://www.thehindu.com/news/national/telangana/irrigation-minister-wants-devadula-works-to-be-speeded-up/article71818619.ece",
+      "published": "2026-12-16T00:41:35+05:30"
+    },
+    {
+      "title": "121 senior Registration Department officers face disciplinary proceedings; 76 still in service",
+      "source": "The Hindu - National",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/121-senior-registration-department-officers-face-disciplinary-proceedings-76-still-in-service/article71817707.ece",
+      "published": "2026-12-16T00:37:25+05:30"
+    },
+    {
+      "title": "Veeramani of ‘Gem Granites’ had purchased 11.788 kg of gold for investment purposes, Prakash Kanniah tells Madras High Court",
+      "source": "The Hindu - National",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/veeramani-of-gem-granites-had-purchased-11788-kg-of-gold-for-investment-purposes-prakash-kanniah-tells-madras-high-court/article71818297.ece",
+      "published": "2026-12-16T00:36:46+05:30"
+    },
+    {
+      "title": "Bodies of four miners found from at least 50 trapped in Indian coal mine - Reuters",
+      "source": "Google News India",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOXVBZnVaRXBhNzFlWHlhc01GQy15LVdRX2tEdDhEZERBM0w2Vm5ENlFNNTY4OHlTWlFEWXhXOTcwSm93WlRNZWhnUVIxTU1hT2hzUXNfSkR2WEhuZzUzYTEteWJTaVVUZmNrRlNqU2sxdURqcjUwOFRYdkFBWDhGanVOSE1oWkxwMVJBYXlBdWRHMTFvaFRENkxQUDNWRmQ4XzAyeG85YlhSZW9rOVB1SA?oc=5",
+      "published": "2026-12-15T19:05:28+00:00"
+    },
+    {
+      "title": "Did you inquire T.N. Finance Minister Marie Wilson in private schools fraud case? Madras High Court asks CCB",
+      "source": "The Hindu - National",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/did-you-inquire-finance-minister-marie-wilson-in-connection-with-private-schools-fraud-case-madras-high-court-asks-ccb/article71814796.ece",
+      "published": "2026-12-16T00:33:47+05:30"
+    },
+    {
+      "title": "India, U.S. announce ‘substantial conclusion’ of interim trade deal",
+      "source": "The Hindu - National",
+      "link": "https://www.thehindu.com/news/national/india-us-ink-historic-trade-deal-in-presence-of-pm-modi-president-trump/article71815682.ece",
+      "published": "2026-12-16T00:30:50+05:30"
+    },
+    {
+      "title": "E.V. Velu, his son withdraw FIR quash plea in sand mining case",
+      "source": "The Hindu - National",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/ev-velu-his-son-withdraw-fir-quash-plea-in-sand-mining-case/article71819468.ece",
+      "published": "2026-12-16T00:21:56+05:30"
+    },
+    {
+      "title": "IFFK 2026 | ‘Fjord’ movie review: Cristian Mungiu’s film is dressed up as a balanced take, but clearly takes a side",
+      "source": "The Hindu - National",
+      "link": "https://www.thehindu.com/entertainment/movies/iffk-2026-fjord-movie-review-cristian-mungius-film-is-dressed-up-as-a-balanced-take-but-clearly-takes-a-side/article71814711.ece",
+      "published": "2026-12-16T00:21:14+05:30"
+    },
+    {
+      "title": "Healthy Ultraprocessed Veggies? Athletes' Elevated Troponin; Cardiologist Sex Gap - MedPage Today",
+      "source": "Google News India",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9abHdjSGpvOEo3eXBqTWdZVzdtYnM3RGJnN3JPZ1FaT1dzdG90TW94ODVBbm03ZGxYdGozOVFSM0ZfRF9iME1oa0ZMYnRUNmVmY09uWElyZW5vbTdZV184ZDJycGZzd0tWZEoxVjM0WE5Fdw?oc=5",
+      "published": "2026-12-15T18:50:34+00:00"
+    },
+    {
+      "title": "Sanjay Malhotra: The RBI governor rewriting India's monetary and regulatory playbook - The Economic Times",
+      "source": "Affairs/Policy (Google News)",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWkdfRGR5cVFpNWFOV1NYTUFqTHhnRWgzQ1NWaURtRm0xUWJJYXZOcm9vcHdTQW81TnQ1WmxMazBDcjY3QXA1S3pWeEtFSkhEM0NHd0tMQUtIWkZsVUlQaE54QnBwZWh6TGdLRkJEVXJHdlEzQ1RHeVpRc0g4RlhhZ2VQaHVCY2RRaV9BRk0zeHRWTzVrQjZBOUlLOVBzX3VENldMYlhJSkhUMmpNRUxwaWRtMFhSRExfelNPQ25kZjdCem5idTF1RktyTi1ZeWlTTTZhQzlkX0RNSU5pX05MZTl1clhGT0NlbTdRX0ZXTVBHX2V2cUdiUFJ6Z1dmQdIBgwJBVV95cUxNMlVRbUt6RWNUZmtzWVlBMnhZSFZyUzlBVEhfeXdveEdLX3d0VENlM0hhQTNnajRXRXVQUFdLbXV5bWctbGJZcXV4dzQtUFpoRDBfcThyTDc5ZjlPNkdrVlk3RDhZMVppc1NuQlBEdjdkY1NWTEFINEd2ZHJwa090b3lvejRRT1dzUFNld1VoSGp6ei1sVmhiQW5iaHhuNlFMUFpiVUdoM05USm5FS2hyc1B1Qi1tbFRmblF0bUtZRzhRMC1nTVpqdktkSHZoam1xa2xZOGZFTjQwWWtLcmlnbHk5aHZRYjNXMkx3d2dvTG9qYkNwNjl1LWJNekhVRWZJenVv?oc=5",
+      "published": "2026-12-15T18:47:06+00:00"
+    },
+    {
+      "title": "Protesters from tribal group lay siege to Chhattisgarh Assembly over reservation, land rights",
+      "source": "The Hindu - National",
+      "link": "https://www.thehindu.com/news/national/chhattisgarh/tribal-protesters-storm-chhattisgarh-assembly-premises-updates/article71817923.ece",
+      "published": "2026-12-16T00:14:54+05:30"
+    },
+    {
+      "title": "Climate’s impact on seasonal migration in Maharashtra",
+      "source": "The Hindu - National",
+      "link": "https://www.thehindu.com/opinion/op-ed/climates-impact-on-seasonal-migration-in-maharashtra/article71819676.ece",
+      "published": "2026-12-16T00:13:29+05:30"
+    },
+    {
+      "title": "Palaniswami slams TVK regime over lack of economic growth in T.N.",
+      "source": "The Hindu - National",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-slams-tvk-regime-over-lack-of-economic-growth-of-tn/article71819375.ece",
+      "published": "2026-12-16T00:08:38+05:30"
+    },
+    {
+      "title": "Bengaluru City Chief Police Commissioner conducts surprise inspection by riding pillion to assess on the ground issues, enforcement challenges and night patrolling",
+      "source": "The Hindu - National",
+      "link": "https://www.thehindu.com/news/cities/bangalore/bengaluru-city-police-commissioner-conducts-surprise-inspection-by-riding-pillion-to-assess-on-the-ground-issues-enforcement-challenges-and-night-patrolling/article71817691.ece",
+      "published": "2026-12-16T00:07:32+05:30"
+    },
+    {
+      "title": "Initiative to record cause of every death in T.N. to be expanded in a phased manner",
+      "source": "The Hindu - National",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/initiative-to-record-cause-of-every-death-in-tn-to-be-expanded-in-a-phased-manner/article71818366.ece",
+      "published": "2026-12-16T00:05:24+05:30"
+    },
+    {
+      "title": "Delhi’s sex ratio rises to 929 female per 1000 male; 75% home births without medical assistance",
+      "source": "The Hindu - National",
+      "link": "https://www.thehindu.com/news/cities/Delhi/delhis-sex-ratio-rises-to-929-female-per-1000-male-75-home-births-without-medical-assistance/article71819269.ece",
+      "published": "2026-12-16T00:02:28+05:30"
+    },
+    {
+      "title": "Tamil Nadu CM Vijay inaugurates 100th music festival of Music Academy",
+      "source": "The Hindu - National",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-inaugurates-100th-music-festival-of-music-academy/article71819254.ece",
+      "published": "2026-12-16T00:02:14+05:30"
+    },
+    {
+      "title": "Assam Speaker cautions against branding people 'Bangladeshi' merely on suspicion",
+      "source": "The Hindu - National",
+      "link": "https://www.thehindu.com/elections/assam-assembly/assam-speaker-cautions-against-branding-people-bangladeshi-merely-on-suspicion/article71817960.ece",
+      "published": "2026-12-15T23:51:47+05:30"
+    },
+    {
+      "title": "India Justice Report flags 56,002 human rights complaints pending amid vacancies across 12 State commissions",
+      "source": "The Hindu - National",
+      "link": "https://www.thehindu.com/news/national/india-justice-report-flags-56002-human-rights-complaints-pending-amid-vacancies-across-12-state-commissions/article71819444.ece",
+      "published": "2026-12-15T23:45:09+05:30"
+    },
+    {
+      "title": "Encounter with elephants killed 89 people in Assam in 2026",
+      "source": "The Hindu - National",
+      "link": "https://www.thehindu.com/news/national/assam/encounter-with-elephants-killed-89-people-in-assam-in-2026/article71819502.ece",
+      "published": "2026-12-15T23:44:01+05:30"
+    },
+    {
+      "title": "190 MLD water treatment plant project in Kochi to be expedited, says Minister",
+      "source": "The Hindu - National",
+      "link": "https://www.thehindu.com/news/national/kerala/190-mld-water-treatment-plant-project-in-kochi-to-be-expedited-says-minister/article71817617.ece",
+      "published": "2026-12-15T23:43:13+05:30"
+    },
+    {
+      "title": "IFFK 2026 | Ottanjaavalmaram movie review : A moving drama that effectively moves beyond its dementia theme",
+      "source": "The Hindu - National",
+      "link": "https://www.thehindu.com/entertainment/movies/iffk-2026-ottanjaavalmaram-movie-review-a-moving-drama-that-effectively-moves-beyond-its-dementia-theme/article71818695.ece",
+      "published": "2026-12-15T23:40:28+05:30"
+    }
+  ],
+  "questions": [
+    {
+      "category": "Polity",
+      "difficulty": "easy",
+      "topic": "Parliament",
+      "question": "How many members can the President of India nominate to the Rajya Sabha?",
+      "options": [
+        "12",
+        "14",
+        "10",
+        "2"
+      ],
+      "answer_index": 0,
+      "explanation": "Under Article 80, the President nominates 12 members to the Rajya Sabha from persons with special knowledge or practical experience in art, literature, science and social service.",
+      "id": "2026-12-16-01"
+    },
+    {
+      "category": "Polity",
+      "difficulty": "medium",
+      "topic": "Borrowed Features",
+      "question": "The Directive Principles of State Policy in the Indian Constitution are borrowed from the constitution of which country?",
+      "options": [
+        "Canada",
+        "Ireland",
+        "United Kingdom",
+        "United States"
+      ],
+      "answer_index": 1,
+      "explanation": "The Directive Principles of State Policy (Part IV) were borrowed from the Irish Constitution, which had itself drawn the idea from the Spanish Constitution. They are non-justiciable guidelines for governance.",
+      "id": "2026-12-16-02"
+    },
+    {
+      "category": "Polity",
+      "difficulty": "medium",
+      "topic": "Fundamental Rights",
+      "question": "Which Article of the Indian Constitution guarantees the Right to Constitutional Remedies?",
+      "options": [
+        "Article 21",
+        "Article 19",
+        "Article 14",
+        "Article 32"
+      ],
+      "answer_index": 3,
+      "explanation": "Article 32 guarantees the Right to Constitutional Remedies, empowering citizens to move the Supreme Court directly for enforcement of Fundamental Rights. Dr. B. R. Ambedkar called it the 'heart and soul' of the Constitution.",
+      "id": "2026-12-16-03"
+    },
+    {
+      "category": "History",
+      "difficulty": "medium",
+      "topic": "Modern India",
+      "question": "The Battle of Plassey, which laid the foundation of British rule in Bengal, was fought in which year?",
+      "options": [
+        "1772",
+        "1764",
+        "1761",
+        "1757"
+      ],
+      "answer_index": 3,
+      "explanation": "The Battle of Plassey (1757) was fought between the British East India Company under Robert Clive and Siraj-ud-Daulah, the Nawab of Bengal. The Battle of Buxar followed in 1764.",
+      "id": "2026-12-16-04"
+    },
+    {
+      "category": "History",
+      "difficulty": "medium",
+      "topic": "Socio-Religious Reform",
+      "question": "Who founded the Arya Samaj in 1875?",
+      "options": [
+        "Swami Dayananda Saraswati",
+        "Swami Vivekananda",
+        "Raja Ram Mohan Roy",
+        "Ishwar Chandra Vidyasagar"
+      ],
+      "answer_index": 0,
+      "explanation": "Swami Dayananda Saraswati founded the Arya Samaj in 1875 in Bombay. Its motto, 'Back to the Vedas', promoted social reform and opposed idol worship and casteism.",
+      "id": "2026-12-16-05"
+    },
+    {
+      "category": "History",
+      "difficulty": "easy",
+      "topic": "Freedom Struggle",
+      "question": "In which year was the Quit India Movement launched?",
+      "options": [
+        "1930",
+        "1942",
+        "1947",
+        "1945"
+      ],
+      "answer_index": 1,
+      "explanation": "The Quit India Movement was launched on 8 August 1942 at the Bombay session of the All India Congress Committee, where Gandhi gave the famous 'Do or Die' call.",
+      "id": "2026-12-16-06"
+    },
+    {
+      "category": "Geography",
+      "difficulty": "medium",
+      "topic": "Mountain Passes",
+      "question": "Which mountain pass connects India with China in the state of Sikkim?",
+      "options": [
+        "Zoji La",
+        "Rohtang Pass",
+        "Nathu La",
+        "Palghat Gap"
+      ],
+      "answer_index": 2,
+      "explanation": "Nathu La, part of the ancient Silk Route, connects Sikkim with the Tibet Autonomous Region of China. It was reopened for border trade in 2006.",
+      "id": "2026-12-16-07"
+    },
+    {
+      "category": "Geography",
+      "difficulty": "easy",
+      "topic": "Rivers",
+      "question": "Which is the longest river flowing entirely within India?",
+      "options": [
+        "Godavari",
+        "Ganga",
+        "Yamuna",
+        "Brahmaputra"
+      ],
+      "answer_index": 1,
+      "explanation": "The Ganga (about 2,525 km) is the longest river within India. The Godavari is the longest peninsular river, often called the 'Dakshin Ganga'.",
+      "id": "2026-12-16-08"
+    },
+    {
+      "category": "Geography",
+      "difficulty": "medium",
+      "topic": "Latitudes",
+      "question": "The Tropic of Cancer passes through how many Indian states?",
+      "options": [
+        "7",
+        "9",
+        "8",
+        "6"
+      ],
+      "answer_index": 2,
+      "explanation": "The Tropic of Cancer passes through 8 Indian states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram.",
+      "id": "2026-12-16-09"
+    },
+    {
+      "category": "Economy",
+      "difficulty": "easy",
+      "topic": "Monetary Policy",
+      "question": "Which institution is responsible for formulating monetary policy in India?",
+      "options": [
+        "SEBI",
+        "Reserve Bank of India",
+        "Ministry of Finance",
+        "NITI Aayog"
+      ],
+      "answer_index": 1,
+      "explanation": "The Reserve Bank of India (RBI), through its Monetary Policy Committee (MPC), sets the repo rate to achieve the inflation target of 4% (plus or minus 2%).",
+      "id": "2026-12-16-10"
+    },
+    {
+      "category": "Economy",
+      "difficulty": "hard",
+      "topic": "Public Finance",
+      "question": "Fiscal deficit is best defined as:",
+      "options": [
+        "Excess of revenue expenditure over revenue receipts",
+        "Excess of government borrowing over repayment",
+        "The difference between exports and imports",
+        "Excess of total expenditure over total receipts excluding borrowings"
+      ],
+      "answer_index": 3,
+      "explanation": "Fiscal deficit equals total expenditure minus total receipts excluding borrowings. It indicates the total borrowing requirement of the government in a financial year.",
+      "id": "2026-12-16-11"
+    },
+    {
+      "category": "Economy",
+      "difficulty": "easy",
+      "topic": "Taxation",
+      "question": "On which date was the Goods and Services Tax (GST) implemented across India?",
+      "options": [
+        "1 July 2017",
+        "15 August 2017",
+        "1 January 2017",
+        "1 April 2016"
+      ],
+      "answer_index": 0,
+      "explanation": "GST came into force on 1 July 2017 via the 101st Constitutional Amendment, replacing multiple indirect taxes under the principle of 'One Nation, One Tax'. The GST Council is its apex decision-making body.",
+      "id": "2026-12-16-12"
+    },
+    {
+      "category": "Science & Tech",
+      "difficulty": "easy",
+      "topic": "Atmosphere",
+      "question": "Which gas is the most abundant in the Earth's atmosphere?",
+      "options": [
+        "Nitrogen",
+        "Argon",
+        "Carbon dioxide",
+        "Oxygen"
+      ],
+      "answer_index": 0,
+      "explanation": "Nitrogen makes up about 78% of the atmosphere by volume, followed by oxygen at about 21%. Argon and carbon dioxide are present in much smaller amounts.",
+      "id": "2026-12-16-13"
+    },
+    {
+      "category": "Science & Tech",
+      "difficulty": "easy",
+      "topic": "Space",
+      "question": "Near which lunar region did ISRO's Chandrayaan-3 successfully soft-land in 2023?",
+      "options": [
+        "South Pole",
+        "Equator",
+        "Sea of Tranquility",
+        "North Pole"
+      ],
+      "answer_index": 0,
+      "explanation": "On 23 August 2023, the Vikram lander of Chandrayaan-3 touched down near the Moon's south pole, making India the first country to land in that region.",
+      "id": "2026-12-16-14"
+    },
+    {
+      "category": "Science & Tech",
+      "difficulty": "medium",
+      "topic": "Biotechnology",
+      "question": "CRISPR-Cas9 is a technology primarily used for:",
+      "options": [
+        "Gene editing",
+        "Solar energy generation",
+        "Vaccine production",
+        "Water purification"
+      ],
+      "answer_index": 0,
+      "explanation": "CRISPR-Cas9 is a precise gene-editing tool. Emmanuelle Charpentier and Jennifer Doudna won the 2020 Nobel Prize in Chemistry for developing it.",
+      "id": "2026-12-16-15"
+    },
+    {
+      "category": "Environment",
+      "difficulty": "medium",
+      "topic": "Conservation",
+      "question": "In which year was Project Tiger launched in India?",
+      "options": [
+        "1973",
+        "1991",
+        "1985",
+        "1972"
+      ],
+      "answer_index": 0,
+      "explanation": "Project Tiger was launched in 1973 to protect the Bengal tiger. It is administered today by the National Tiger Conservation Authority (NTCA).",
+      "id": "2026-12-16-16"
+    },
+    {
+      "category": "Environment",
+      "difficulty": "medium",
+      "topic": "Atmospheric Science",
+      "question": "Which group of gases is primarily responsible for depletion of the ozone layer?",
+      "options": [
+        "Methane",
+        "Chlorofluorocarbons (CFCs)",
+        "Carbon dioxide",
+        "Nitrogen"
+      ],
+      "answer_index": 1,
+      "explanation": "Chlorofluorocarbons (CFCs) release chlorine that destroys ozone. The Montreal Protocol (1987) phases out such ozone-depleting substances.",
+      "id": "2026-12-16-17"
+    },
+    {
+      "category": "Environment",
+      "difficulty": "easy",
+      "topic": "Conventions",
+      "question": "The Ramsar Convention is associated with the conservation of:",
+      "options": [
+        "Forests",
+        "Coral reefs",
+        "Deserts",
+        "Wetlands"
+      ],
+      "answer_index": 3,
+      "explanation": "The Ramsar Convention (1971) is an international treaty for the conservation and sustainable use of wetlands. India has over 80 designated Ramsar sites.",
+      "id": "2026-12-16-18"
+    },
+    {
+      "category": "Current Affairs",
+      "difficulty": "medium",
+      "topic": "Legislation",
+      "question": "The Nari Shakti Vandan Adhiniyam (2023) provides reservation for women in which bodies?",
+      "options": [
+        "Lok Sabha and State Legislative Assemblies",
+        "Panchayats only",
+        "Rajya Sabha only",
+        "The Union Cabinet"
+      ],
+      "answer_index": 0,
+      "explanation": "Enacted as the 106th Constitutional Amendment, the Nari Shakti Vandan Adhiniyam provides 33% reservation for women in the Lok Sabha and State Legislative Assemblies.",
+      "id": "2026-12-16-19"
+    },
+    {
+      "category": "Current Affairs",
+      "difficulty": "easy",
+      "topic": "Global Summits",
+      "question": "In which year did India hold the G20 Presidency and host the Leaders' Summit in New Delhi?",
+      "options": [
+        "2022",
+        "2024",
+        "2023",
+        "2021"
+      ],
+      "answer_index": 2,
+      "explanation": "India held the G20 Presidency from December 2022 to November 2023, hosting the summit in New Delhi in September 2023 under the theme 'Vasudhaiva Kutumbakam - One Earth, One Family, One Future'.",
+      "id": "2026-12-16-20"
+    },
+    {
+      "category": "Current Affairs",
+      "difficulty": "easy",
+      "topic": "Sports",
+      "question": "Which city hosted the 2024 Summer Olympic Games?",
+      "options": [
+        "Brisbane",
+        "Los Angeles",
+        "Paris",
+        "Tokyo"
+      ],
+      "answer_index": 2,
+      "explanation": "Paris, France hosted the 2024 Summer Olympics. Los Angeles is scheduled to host the next edition in 2028.",
+      "id": "2026-12-16-21"
+    },
+    {
+      "category": "International Relations",
+      "difficulty": "medium",
+      "topic": "Groupings",
+      "question": "The QUAD grouping consists of India, the United States, Japan and which fourth country?",
+      "options": [
+        "Australia",
+        "South Korea",
+        "France",
+        "United Kingdom"
+      ],
+      "answer_index": 0,
+      "explanation": "The QUAD (Quadrilateral Security Dialogue) comprises India, the USA, Japan and Australia, focusing on a free, open and inclusive Indo-Pacific.",
+      "id": "2026-12-16-22"
+    },
+    {
+      "category": "International Relations",
+      "difficulty": "easy",
+      "topic": "United Nations",
+      "question": "Where is the headquarters of the United Nations located?",
+      "options": [
+        "Vienna",
+        "Paris",
+        "New York",
+        "Geneva"
+      ],
+      "answer_index": 2,
+      "explanation": "The UN headquarters is in New York City, USA. Other major UN offices are in Geneva, Vienna and Nairobi.",
+      "id": "2026-12-16-23"
+    },
+    {
+      "category": "International Relations",
+      "difficulty": "medium",
+      "topic": "Groupings",
+      "question": "Which country joined the original BRIC grouping in 2010 to form BRICS?",
+      "options": [
+        "South Africa",
+        "South Korea",
+        "Singapore",
+        "Saudi Arabia"
+      ],
+      "answer_index": 0,
+      "explanation": "South Africa joined Brazil, Russia, India and China in 2010, turning BRIC into BRICS. The grouping expanded further with new members from 2024.",
+      "id": "2026-12-16-24"
+    },
+    {
+      "category": "Art & Culture",
+      "difficulty": "easy",
+      "topic": "Classical Dance",
+      "question": "Kathakali, known for its elaborate costumes and facial expressions, is a classical dance form of which state?",
+      "options": [
+        "Assam",
+        "Manipur",
+        "Kerala",
+        "Odisha"
+      ],
+      "answer_index": 2,
+      "explanation": "Kathakali is a classical dance-drama of Kerala, distinguished by its colourful make-up, elaborate costumes and stylised expressions drawn from epics.",
+      "id": "2026-12-16-25"
+    },
+    {
+      "category": "Art & Culture",
+      "difficulty": "medium",
+      "topic": "Architecture",
+      "question": "The Khajuraho group of temples was built by which dynasty?",
+      "options": [
+        "Chandelas",
+        "Cholas",
+        "Pallavas",
+        "Rashtrakutas"
+      ],
+      "answer_index": 0,
+      "explanation": "The Khajuraho temples were built by the Chandela dynasty between the 9th and 11th centuries. They are a UNESCO World Heritage Site known for Nagara-style architecture.",
+      "id": "2026-12-16-26"
+    },
+    {
+      "category": "Art & Culture",
+      "difficulty": "easy",
+      "topic": "Classical Dance",
+      "question": "The classical dance form Bharatanatyam originated in which Indian state?",
+      "options": [
+        "Karnataka",
+        "Kerala",
+        "Andhra Pradesh",
+        "Tamil Nadu"
+      ],
+      "answer_index": 3,
+      "explanation": "Bharatanatyam originated in Tamil Nadu and is one of the eight classical dance forms of India recognised by the Sangeet Natak Akademi.",
+      "id": "2026-12-16-27"
+    },
+    {
+      "category": "Govt Schemes",
+      "difficulty": "easy",
+      "topic": "Social Welfare",
+      "question": "In which year was the Beti Bachao Beti Padhao scheme launched?",
+      "options": [
+        "2015",
+        "2014",
+        "2016",
+        "2017"
+      ],
+      "answer_index": 0,
+      "explanation": "Beti Bachao Beti Padhao was launched in January 2015 from Panipat, Haryana, to address the declining child sex ratio and promote education of the girl child.",
+      "id": "2026-12-16-28"
+    },
+    {
+      "category": "Govt Schemes",
+      "difficulty": "easy",
+      "topic": "Agriculture",
+      "question": "Under the PM-KISAN scheme, what annual income support is given to eligible farmer families?",
+      "options": [
+        "Rs 12,000",
+        "Rs 2,000",
+        "Rs 10,000",
+        "Rs 6,000"
+      ],
+      "answer_index": 3,
+      "explanation": "PM-KISAN provides Rs 6,000 per year to eligible farmer families in three equal installments of Rs 2,000, transferred directly to bank accounts.",
+      "id": "2026-12-16-29"
+    },
+    {
+      "category": "Govt Schemes",
+      "difficulty": "medium",
+      "topic": "Health",
+      "question": "Ayushman Bharat (PM-JAY) provides health cover of up to how much per family per year?",
+      "options": [
+        "Rs 5 lakh",
+        "Rs 3 lakh",
+        "Rs 10 lakh",
+        "Rs 1 lakh"
+      ],
+      "answer_index": 0,
+      "explanation": "PM-JAY provides health cover of up to Rs 5 lakh per family per year for secondary and tertiary care hospitalisation. It is among the world's largest health assurance schemes.",
+      "id": "2026-12-16-30"
+    }
+  ]
+}
