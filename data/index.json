@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-20T10:56:41.849329+05:30",
+  "updated_at": "2026-12-21T11:29:17.364976+05:30",
   "days": [
+    {
+      "date": "2026-12-21",
+      "file": "quiz-2026-12-21.json",
+      "count": 30,
+      "generator": "fallback-bank"
+    },
     {
       "date": "2026-12-20",
       "file": "quiz-2026-12-20.json",
